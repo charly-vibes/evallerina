@@ -2,8 +2,8 @@ plugins = []
 
 [project]
 name = "evallerina"
-version = "2026.10.5"
+version = "2026.11.17"
 description = ""
-tool_commit = "8cd08af"
+tool_commit = "5a9a135"
 
 [llm]

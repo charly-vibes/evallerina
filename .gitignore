@@ -4,3 +4,11 @@
 *.db
 .beads-credential-key
 .beads.gate.lock
+
+# tool data dirs (managed by `ddl init --gates`)
+.testaruda/
+.pretender/
+
+# ddl: tracked beads export negates the global ignore (DDL-9kz.2)
+!.beads/
+.beads/embeddeddolt/
