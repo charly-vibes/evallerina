@@ -1,0 +1,65 @@
+# lefthook.yml — ddl-managed gates (created by `ddl init --gates`)
+# Managed blocks: markers `# ddl:managed:start/end (hook)` — edit around them.
+#
+# Ordering: lefthook's `priority` field only orders commands when
+# `parallel: false` or `piped: true` (lefthook docs) — under `parallel: true`
+# every command races. This block sits after the `bd` entry, so the default
+# sequential mode runs the gates after bd's pre-commit export;
+# `ddl-close-evidence` additionally re-exports .beads/issues.jsonl itself
+# before scanning, so a default close is caught under any execution order.
+# Optional gate (opt-in, DDL-c0a9.18): help-snapshot drift — set
+# `gates.help_snapshot = "ddl gates help-snapshot"` in .ddl/config.toml
+# and re-run `ddl init --gates` (requires docs/snapshots/ddl-help.txt).
+
+pre-commit:
+  commands:
+# sad:managed:start
+    sad-check:
+      run: sad check
+# sad:managed:end
+    bd:
+      run: bd hooks run pre-commit
+    # ddl:managed:start (pre-commit)
+    ddl-ah-check:
+      run: ah check
+    ddl-pretender-gate:
+      run: pretender check --staged --mode gate
+    ddl-spk-lint:
+      run: spk lint openspec/specs || test $? -eq 2
+    ddl-close-evidence:
+      run: |
+        set -eu
+        # The scan must see the POST-export index (DDL-c0a9.12): lefthook gives no
+        # ordering guarantee under `parallel: true` (`priority` only orders when
+        # `parallel: false` or `piped: true`), so the gate re-exports itself.
+        if git ls-files --error-unmatch -- .beads/issues.jsonl >/dev/null 2>&1; then
+          if command -v bd >/dev/null 2>&1; then
+            if bd export -o .beads/issues.jsonl 2>/dev/null; then
+              git add -f .beads/issues.jsonl 2>/dev/null || echo "close-evidence: could not stage the refreshed export — gating the index as-is" >&2
+            else
+              echo "close-evidence: bd export failed — gating the staged export as-is" >&2
+            fi
+          fi
+        fi
+        ddl gates close-evidence --staged
+    # ddl:managed:end (pre-commit)
+
+pre-push:
+  commands:
+# sad:managed:start
+    sad-check:
+      run: sad check
+# sad:managed:end
+    bd:
+      run: bd hooks run pre-push
+    # ddl:managed:start (pre-push)
+    ddl-ah-check:
+      run: ah check
+    # ddl:managed:end (pre-push)
+
+commit-msg:
+  commands:
+    # ddl:managed:start (commit-msg)
+    ddl-commit-citation:
+      run: ddl gates commit-citation {1}
+    # ddl:managed:end (commit-msg)
