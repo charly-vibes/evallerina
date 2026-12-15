@@ -9,6 +9,3 @@
 .testaruda/
 .pretender/
 
-# ddl: tracked beads export negates the global ignore (DDL-9kz.2)
-!.beads/
-.beads/embeddeddolt/
