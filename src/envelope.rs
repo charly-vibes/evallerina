@@ -64,9 +64,7 @@ impl From<JsonError> for EnvelopeError {
 /// either channel layout with no local hint parser to drift.
 pub fn remediation_commands(value: &Value) -> Vec<String> {
     match parse_envelope_value(value) {
-        Ok(EnvelopeOutcome::Error {
-            hint_commands, ..
-        }) => hint_commands,
+        Ok(EnvelopeOutcome::Error { hint_commands, .. }) => hint_commands,
         _ => Vec::new(),
     }
 }
