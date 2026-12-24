@@ -51,7 +51,7 @@ jobs:
       - name: Check out first-party routing siblings (../<name>)
         run: |
           mv dulce-de-leche ../dulce-de-leche
-          for repo in wai genesis espectacular dont testaruda whisper pretender vampiro incitaciones specodelic funkalization wild; do
+          for repo in wai genesis espectacular dont testaruda whisper pretender vampiro incitaciones specodelic funkalization wild sad bajan podras kaya heaven signo; do
             git clone --quiet --depth 1 "https://github.com/charly-vibes/${repo}.git" "../${repo}"
           done
 
