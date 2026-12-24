@@ -25,7 +25,13 @@ tier2 model="openrouter/free" scenario="" budget="20":
     cargo run --release -- "${args[@]}"
 
 # Build + test the harness crate
-ci: tier0
+ci: tier0 standard-gate
+
+# Fleet standard gate (evallerina-a5x): enrolled in `ddl gates standard`.
+# Accepted gaps live in .ddl/standard.toml with an expiry; delete them as
+# they are fixed. Runs here and via the lefthook pre-push chain.
+standard-gate:
+    ddl gates standard
 
 # Fixture sandbox smoke test: provision binaries, run one replay scenario
 smoke:

@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "evallerina",
+  "project_id": "69c3c4ff-a2f9-4c02-9311-a12377caaddb"
+}

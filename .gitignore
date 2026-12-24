@@ -9,3 +9,9 @@
 .testaruda/
 .pretender/
 
+
+# Beads / Dolt files (added by bd init)
+.beads/proxieddb/
+*.gate.lock*
+.dont/
+.vampiro/
