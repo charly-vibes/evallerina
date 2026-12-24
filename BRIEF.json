@@ -1,24 +1,24 @@
 {
   "ok": true,
   "envelope_version": "0.1",
-  "cli_version": "0.5.0",
+  "cli_version": "0.5.1",
   "envelope_kind": "ok",
   "data": {
     "schema_version": "brief.v1",
-    "as_of": "2026-12-15",
-    "generated_at": "2026-12-15T18:45:54.532171651Z",
+    "as_of": "2026-12-24",
+    "generated_at": "2026-12-24T19:46:14.310262050Z",
     "sources": [
       {
         "name": "beads",
-        "status": "missing",
-        "observed_at": null,
-        "staleness": "unknown",
-        "detail": ".beads/issues.jsonl does not exist"
+        "status": "present",
+        "observed_at": "2026-12-24T19:45:52Z",
+        "staleness": "fresh",
+        "detail": null
       },
       {
         "name": "git",
         "status": "present",
-        "observed_at": "2026-12-15T18:45:54Z",
+        "observed_at": "2026-12-21T12:06:27Z",
         "staleness": "fresh",
         "detail": null
       },
@@ -50,64 +50,326 @@
     },
     "purpose_lite": null,
     "focus": [],
-    "in_flight": [],
-    "blocked": [],
-    "next": [],
+    "in_flight": [
+      {
+        "id": "evallerina-8li",
+        "title": "Revalidate :free model registry — 3 of 4 models return http_error on 100% of cells",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 59,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-9yy",
+        "title": "Implement Hegel property tests",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "evallerina-w6l"
+        ],
+        "age_days": 38,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-w6l",
+        "title": "Research: Hegel property-based testing plan (antithesis-research)",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 38,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-17o",
+        "title": "Persist tier-2 rotation JSONL + dashboard into reports/ in-repo",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 59,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-a3a",
+        "title": "Resolve 'openrouter/free' model-id provenance; record concrete resolved id per trial",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 59,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-a5x",
+        "title": "Enroll evallerina in ddl gates standard",
+        "status": "in_progress",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 0,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-cc1",
+        "title": "docs: apply README front-door standard v0.4 (§5.1)",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 38,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-e4r",
+        "title": "feedback: adopt genesis::feedback (new feedback subcommand)",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 27,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-el4",
+        "title": "doc-audit routing: tokens don't distinguish tools sharing a repo (ah/espectacular)",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 65,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-vvt",
+        "title": "ablate: schedule ablation cells in the weekly tier-2 rotation",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 59,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-1h8",
+        "title": "Route ERR_ENVELOPE_HINT_BLINDNESS signal to genesis AIX (cross-repo, needs authorization)",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [
+          "evallerina-8li",
+          "evallerina-a3a"
+        ],
+        "age_days": 59,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-41g",
+        "title": "ablate: wire AblationReport deltas into ddl-family-evaluation value plan",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [
+          "evallerina-vvt"
+        ],
+        "age_days": 59,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-73q",
+        "title": "Validation + dogfood rotation (add-ecosystem-doc-evals phase 6)",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [
+          "evallerina-t7n"
+        ],
+        "age_days": 65,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-jzq",
+        "title": "Doc-findability scenarios: testaruda, ah (post-turu extension)",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 65,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-t7n",
+        "title": "Edge-exploration scenarios + classifier (add-ecosystem-doc-evals phase 5)",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 65,
+        "reason": null,
+        "confirmed_at": null
+      }
+    ],
+    "blocked": [
+      {
+        "id": "evallerina-9yy",
+        "title": "Implement Hegel property tests",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "evallerina-w6l"
+        ],
+        "age_days": 38,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-1h8",
+        "title": "Route ERR_ENVELOPE_HINT_BLINDNESS signal to genesis AIX (cross-repo, needs authorization)",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [
+          "evallerina-8li",
+          "evallerina-a3a"
+        ],
+        "age_days": 59,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-41g",
+        "title": "ablate: wire AblationReport deltas into ddl-family-evaluation value plan",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [
+          "evallerina-vvt"
+        ],
+        "age_days": 59,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-73q",
+        "title": "Validation + dogfood rotation (add-ecosystem-doc-evals phase 6)",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [
+          "evallerina-t7n"
+        ],
+        "age_days": 65,
+        "reason": null,
+        "confirmed_at": null
+      }
+    ],
+    "next": [
+      {
+        "id": "evallerina-8li",
+        "title": "Revalidate :free model registry — 3 of 4 models return http_error on 100% of cells",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 59,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-w6l",
+        "title": "Research: Hegel property-based testing plan (antithesis-research)",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 38,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-17o",
+        "title": "Persist tier-2 rotation JSONL + dashboard into reports/ in-repo",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 59,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-a3a",
+        "title": "Resolve 'openrouter/free' model-id provenance; record concrete resolved id per trial",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 59,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "evallerina-cc1",
+        "title": "docs: apply README front-door standard v0.4 (§5.1)",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 38,
+        "reason": null,
+        "confirmed_at": null
+      }
+    ],
     "parked": [],
     "needs_retriage": [],
     "recent": [
       {
-        "sha": "fb3411bd8f013ff5a0831d437a62f58e52b3d667",
-        "committed_at": "2026-12-15T18:45:54Z",
-        "subject": "chore: fleet pass - ddl 0.15.0, verified bajan/kaya/podras releases, retire versions.ddl.toml, drop unverified escape",
+        "sha": "f41c68d07272113102db8367899f230382f49a9b",
+        "committed_at": "2026-12-21T12:06:27Z",
+        "subject": "chore(reports): append tier-2 rotation rows (2026-12-21)",
         "outcome": null
       },
       {
-        "sha": "828d540df1d73b19af7d81fd24ae101f7abd7af8",
-        "committed_at": "2026-12-15T15:47:40Z",
-        "subject": "Merge pull request #1 from charly-vibes/feat/ddl-5f0m-env-rollout",
+        "sha": "f30ddae5f5e2d6bfdded387200ca89f09e2edef2",
+        "committed_at": "2026-12-15T20:02:18Z",
+        "subject": "Merge pull request #2 from charly-vibes/feat/fleet-pass-0.15.0",
         "outcome": null
       },
       {
-        "sha": "acaed470beaa43ed4dadf0be536cbe1fd62c143e",
-        "committed_at": "2026-12-15T15:47:17Z",
-        "subject": "chore: declare the tool environment (DDL-5f0m rollout - no-CI repo)",
+        "sha": "d94cf4157858c4c96cfa4731002e5e500241106d",
+        "committed_at": "2026-12-15T19:57:34Z",
+        "subject": "style: cargo fmt - clears the fmt-check drift exposed by the first CI run",
         "outcome": null
       },
       {
-        "sha": "cb0768b769bf24d271e910751ef10a0c424292c5",
-        "committed_at": "2026-12-14T21:00:03Z",
-        "subject": "chore(reports): append tier-2 rotation rows (2026-12-14)",
+        "sha": "54a3fe01326eb9bd7f06ab5c785d5370267d8b0a",
+        "committed_at": "2026-12-15T19:39:43Z",
+        "subject": "chore: micro-pass follow-up - add .wai symlink for released wai",
         "outcome": null
       },
       {
-        "sha": "32f91be73ade64af62464a173f05bde8dfeb2ce4",
-        "committed_at": "2026-12-12T14:19:32Z",
-        "subject": "chore(gates): arm EGRP gates via ddl init --gates (DDL-c0a9.11)",
+        "sha": "c33573eef29a654ed6aad13d007c5b4a41d20237",
+        "committed_at": "2026-12-15T19:38:40Z",
+        "subject": "chore: micro-pass - bajan 0.4.2, ddl 0.15.1 bootstrap, wai relocation symlink",
         "outcome": null
       }
     ],
     "health": {
-      "status": "unknown",
-      "basis": "none",
-      "signals": [],
+      "status": "amber",
+      "basis": "signals",
+      "signals": [
+        {
+          "kind": "orphan_commits",
+          "reason": "8 commits in the 14-day window link no tracker id or open work-item path: 32f91be73ade64af62464a173f05bde8dfeb2ce4 (chore(gates): arm EGRP gates via ddl init --gates (DDL-c0a9.11)); 54a3fe01326eb9bd7f06ab5c785d5370267d8b0a (chore: micro-pass follow-up - add .wai symlink for released wai); acaed470beaa43ed4dadf0be536cbe1fd62c143e (chore: declare the tool environment (DDL-5f0m rollout - no-CI repo)); c33573eef29a654ed6aad13d007c5b4a41d20237 (chore: micro-pass - bajan 0.4.2, ddl 0.15.1 bootstrap, wai relocation symlink); cb0768b769bf24d271e910751ef10a0c424292c5 (chore(reports): append tier-2 rotation rows (2026-12-14)); d94cf4157858c4c96cfa4731002e5e500241106d (style: cargo fmt - clears the fmt-check drift exposed by the first CI run); ef88c5d82ef699722da8396378228696ab6cf573 (chore: fleet pass - ddl 0.15.0, verified bajan/kaya/podras releases, retire versions.ddl.toml, drop unverified escape); f41c68d07272113102db8367899f230382f49a9b (chore(reports): append tier-2 rotation rows (2026-12-21))"
+        }
+      ],
       "owner": null,
-      "reason": null
+      "reason": "orphan_commits: 8 commits in the 14-day window link no tracker id or open work-item path: 32f91be73ade64af62464a173f05bde8dfeb2ce4 (chore(gates): arm EGRP gates via ddl init --gates (DDL-c0a9.11)); 54a3fe01326eb9bd7f06ab5c785d5370267d8b0a (chore: micro-pass follow-up - add .wai symlink for released wai); acaed470beaa43ed4dadf0be536cbe1fd62c143e (chore: declare the tool environment (DDL-5f0m rollout - no-CI repo)); c33573eef29a654ed6aad13d007c5b4a41d20237 (chore: micro-pass - bajan 0.4.2, ddl 0.15.1 bootstrap, wai relocation symlink); cb0768b769bf24d271e910751ef10a0c424292c5 (chore(reports): append tier-2 rotation rows (2026-12-14)); d94cf4157858c4c96cfa4731002e5e500241106d (style: cargo fmt - clears the fmt-check drift exposed by the first CI run); ef88c5d82ef699722da8396378228696ab6cf573 (chore: fleet pass - ddl 0.15.0, verified bajan/kaya/podras releases, retire versions.ddl.toml, drop unverified escape); f41c68d07272113102db8367899f230382f49a9b (chore(reports): append tier-2 rotation rows (2026-12-21))"
     },
     "truncation": {
       "applied": true,
       "omitted_counts": {
-        "recent": 193
+        "next": 5,
+        "recent": 195
       }
     },
-    "head_sha": "fb3411bd8f013ff5a0831d437a62f58e52b3d667",
-    "source_hash": "5ec4b68fcecfe567e85bc69ebb0c78a56c432001bbfa1e7166aaa2911c59221e",
+    "head_sha": "f41c68d07272113102db8367899f230382f49a9b",
+    "source_hash": "0c62dc53f61e38821808b7df9c6ea497f8955392a1e6a4d90bc90c223fe5e653",
     "warnings": [
-      {
-        "source": "beads",
-        "code": "beads_missing",
-        "detail": "missing .beads/issues.jsonl"
-      },
       {
         "source": "curation",
         "code": "curation_missing",

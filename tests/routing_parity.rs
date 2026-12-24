@@ -511,7 +511,7 @@ fn real_workspace_parity_is_green() {
     );
     // One row per managed tool — the gate never silently skips a
     // first-party tool (anti-goal).
-    assert_eq!(report.rows.len(), 13, "one row per managed tool");
+    assert_eq!(report.rows.len(), 19, "one row per managed tool");
     // The upstream entries resolve as data rows.
     for tool in ["bd", "openspec"] {
         let row = report
